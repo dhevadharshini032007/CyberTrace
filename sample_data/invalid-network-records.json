@@ -1,0 +1,6 @@
+{
+  "records": [
+    {"event_id":"BAD-NET-01","timestamp":"2026-11-12T15:20:00Z","user_id":"lee.analyst","device_id":"WS-031","event_type":"connection_open"},
+    {"event_id":"BAD-NET-02","timestamp":"later this afternoon","ip_address":"192.0.2.194","device_id":"LT-099","event_type":"connection_closed"}
+  ]
+}

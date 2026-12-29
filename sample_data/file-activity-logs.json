@@ -1,0 +1,8 @@
+{
+  "events": [
+    {"event_id":"FILE-2001","timestamp":"2026-11-12T13:40:10Z","user":"avery.chen","source_ip":"198.51.100.24","host":"LT-044","action":"file_open","file_path":"D:/Casework/Quarterly review.docx"},
+    {"event_id":"FILE-2002","timestamp":"2026-11-12T13:43:51Z","user":"jordan.patel","source_ip":"203.0.113.17","host":"WS-018","action":"file_modified","file_path":"D:/Shared/Access register.xlsx"},
+    {"event_id":"FILE-2003","timestamp":"2026-11-12T13:50:28Z","user":"morgan.rivera","source_ip":"192.0.2.83","host":"LT-021","action":"file_copied","file_path":"D:/Casework/Device inventory.csv"},
+    {"event_id":"FILE-2004","timestamp":"2026-11-12T14:02:04Z","user":"sam.taylor","source_ip":"203.0.113.61","host":"VDI-006","action":"file_deleted","file_path":"D:/Temp/working-notes.txt"}
+  ]
+}

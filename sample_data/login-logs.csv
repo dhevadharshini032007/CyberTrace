@@ -1,0 +1,6 @@
+event_id,timestamp,user_id,ip_address,device_id,event_type,authentication_method
+AUTH-1001,2026-11-12T08:14:22-05:00,avery.chen,198.51.100.24,LT-044,login_success,password_and_mfa
+AUTH-1002,2026-11-12T13:21:06Z,jordan.patel,203.0.113.17,WS-018,login_failure,password
+AUTH-1003,2026-11-12T13:26:41Z,morgan.rivera,192.0.2.83,LT-021,mfa_challenge,mobile_authenticator
+AUTH-1004,2026-11-12T09:32:15-05:00,avery.chen,198.51.100.24,LT-044,logout,session
+AUTH-1005,2026-11-12T14:48:09Z,sam.taylor,203.0.113.61,VDI-006,login_success,security_key

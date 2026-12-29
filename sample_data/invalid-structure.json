@@ -1,0 +1,4 @@
+[
+  {"event_id":"BAD-SHAPE-01","timestamp":"2026-11-12T15:30:00Z","user_id":"lee.analyst"},
+  "this entry is deliberately not a record object"
+]

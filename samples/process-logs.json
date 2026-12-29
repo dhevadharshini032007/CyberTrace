@@ -1,0 +1,6 @@
+{
+  "records": [
+    {"event_id":"PROC-301","timestamp":"2026-10-08T14:15:10Z","user_id":"alex.morgan","device_id":"WS-014","process_name":"editor.exe"},
+    {"event_id":"PROC-302","timestamp":"2026-10-08T14:17:42Z","user_id":"jamie.lee","device_id":"WS-008","process_name":"archive-tool.exe"}
+  ]
+}

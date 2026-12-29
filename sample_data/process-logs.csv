@@ -1,0 +1,5 @@
+event_id,datetime,username,ip,deviceid,event_type,process_name,parent_process,pid
+PROC-3001,2026-11-12T13:47:02Z,avery.chen,198.51.100.24,LT-044,process_started,excel.exe,explorer.exe,4812
+PROC-3002,2026-11-12T13:49:18Z,jordan.patel,203.0.113.17,WS-018,process_started,archive-viewer.exe,explorer.exe,7116
+PROC-3003,2026-11-12T13:51:46Z,morgan.rivera,192.0.2.83,LT-021,process_terminated,inventory-tool.exe,explorer.exe,3320
+PROC-3004,2026-11-12T14:06:33Z,sam.taylor,203.0.113.61,VDI-006,process_started,browser.exe,explorer.exe,9054

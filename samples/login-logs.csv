@@ -1,0 +1,4 @@
+event_id,timestamp,user_id,ip_address,device_id,event_type
+AUTH-001,2026-10-08T09:14:22-04:00,alex.morgan,198.51.100.24,WS-014,login_success
+AUTH-002,2026-10-08T09:20:03Z,jamie.lee,203.0.113.17,WS-008,login_failure
+AUTH-003,not-a-timestamp,,192.0.2.55,WS-021,login_success

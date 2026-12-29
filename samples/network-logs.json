@@ -1,0 +1,4 @@
+[
+  {"event_id":"NET-101","timestamp":"2026-10-08T13:22:00Z","source_ip":"192.0.2.10","device_id":"GW-01","event_type":"connection_open"},
+  {"event_id":"NET-102","timestamp":"2026-10-08T13:24:30Z","source_ip":"198.51.100.45","device_id":"GW-01","event_type":"connection_closed"}
+]

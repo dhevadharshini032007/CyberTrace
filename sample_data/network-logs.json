@@ -1,0 +1,6 @@
+[
+  {"event_id":"NET-4001","timestamp":"2026-11-12T13:55:03Z","user_id":"avery.chen","ip_address":"198.51.100.24","device_id":"LT-044","event_type":"connection_open","destination_ip":"203.0.113.90","destination_port":443},
+  {"event_id":"NET-4002","timestamp":"2026-11-12T13:57:44Z","user_id":"jordan.patel","ip_address":"203.0.113.17","device_id":"WS-018","event_type":"dns_query","destination_ip":"192.0.2.53","query":"intranet.example.test"},
+  {"event_id":"NET-4003","timestamp":"2026-11-12T14:01:12Z","user_id":"morgan.rivera","ip_address":"192.0.2.83","device_id":"LT-021","event_type":"connection_closed","destination_ip":"198.51.100.210","destination_port":443},
+  {"event_id":"NET-4004","timestamp":"2026-11-12T14:09:59Z","user_id":"sam.taylor","ip_address":"203.0.113.61","device_id":"VDI-006","event_type":"connection_open","destination_ip":"192.0.2.145","destination_port":22}
+]
